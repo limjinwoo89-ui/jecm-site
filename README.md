@@ -1,0 +1,48 @@
+# 기업과 공동체 경영연구 — 기업과공동체연구소 홈페이지 시안
+
+정적 HTML 사이트 (외부 CDN·외부 스크립트 없음, 자체 호스팅 웹폰트).
+GitHub Pages 등 정적 호스팅에 `jec-site/` 폴더를 그대로 올리면 바로 동작합니다.
+
+## 구조
+
+- `index.html` — 홈 (히어로 · 학술지 소개 · 독립 학술지 섹션 6 · 연구소 소개 · 최근 공지/Call for Papers · 2027 발행 계획)
+- `about.html` — 연구소 소개 (미션·비전·핵심가치 · 연구분야 · 연구소장 인사말 · 조직 · 추진 현황)
+- `journal.html` — 학술지 소개 (Aims & Scope · 게재 논문 유형 · 발행 정보 · 운영 원칙)
+- `editorial-board.html` — 편집위원회
+- `ethics-committee.html` — 윤리위원회
+- `submission.html` — 원고제출방법 (JAMS 안내) · `#jams`
+- `schedule.html` — 발행일정 및 비용
+- `regulations.html` — 규정 (문서 6종 + 통합본 + 핵심 규정 요약)
+- `archive.html` — 학술지자료실
+- `notices.html` — 공지사항 / Call for Papers (`#cfp`, `#board`, `#ethics`, `#rules`)
+- `404.html`
+- `assets/` — `styles.css`, `app.js`, `favicon.svg`, `fonts/` (JEC Serif / JEC Sans woff2 subset)
+- `docs/` — 창간 규정 세트 문서가 있는 경우 복사되어 내려받기 링크로 연결됩니다.
+  (`downloads/jec-launch-pack/`에 문서가 생기면 `python3 work/jec-site/build.py`를 다시 실행)
+
+## 확정 반영 사항
+
+- 학술지명: 《기업과 공동체 경영연구》 / Journal of Enterprise and Community Management / 약칭 JECM
+- 발행기관: 사단법인 기업과공동체 부설 기업과공동체연구소
+- 발행 주기: 연 2회 — 매년 3월 31일, 9월 30일 · 온라인 오픈액세스(OA)
+- 창간호: 제1권 제1호, 2027년 3월 31일 발간 예정 / 제2호: 2027년 9월 30일
+
+## 검색 차단
+
+모든 페이지에 `<meta name="robots" content="noindex,nofollow">`, `robots.txt`는 `Disallow: /`.
+정식 오픈 시 두 곳을 해제합니다.
+
+## 미확정 자리표시 (지어내지 않고 표시)
+
+- 인물: `[위촉 예정]` (연구소장·편집위원장·편집위원·윤리위원장·윤리위원)
+- 주소·전화·이메일: `[기입 필요]`
+- eISSN / ISSN / DOI: `[발급 예정]` / `[도입 예정]`
+- JAMS URL: `[URL 기입 필요]`
+- 비용(투고료·심사료·게재료): `[기입 필요]`
+- 일정: `[일정 확정 시 수정]`, 이사회 의결: `[이사회 의결 예정]`
+
+## 폰트 재생성
+
+본문 글자가 바뀌면 `python3 work/jec-site/build.py`를 다시 실행하면 사용된 글자만으로
+`assets/fonts/jec-serif.woff2`, `jec-sans.woff2`가 다시 서브셋됩니다.
+(원본: `work/jec-site/_fonts_src/` Noto Serif KR / Noto Sans KR 가변폰트, SIL OFL)
