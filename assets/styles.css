@@ -133,6 +133,7 @@ table { border-collapse: collapse; width: 100%; }
 .masthead-inner { display: flex; align-items: center; justify-content: space-between; gap: 24px; min-height: 78px; }
 .brand { display: inline-flex; align-items: center; gap: 13px; color: var(--ink); flex: none; }
 .brand:hover { color: var(--ink); }
+.brand-logo { display: block; height: 44px; width: auto; max-width: none; flex: none; }
 .brand-badge {
   width: 48px; height: 44px; flex: none;
   display: grid; place-items: center;
@@ -579,6 +580,7 @@ table { border-collapse: collapse; width: 100%; }
 @media (max-width: 1080px) {
   .mega { right: -40px; width: 640px; }
   .nav-list > li > a, .nav-parent { padding: 0 12px; font-size: 14.5px; }
+  .brand-logo { height: 40px; }
   .page-grid { gap: 44px; }
 }
 
@@ -674,6 +676,7 @@ table { border-collapse: collapse; width: 100%; }
   .utility-inner { justify-content: flex-end; }
   .masthead-inner { min-height: 66px; gap: 10px; }
   .brand { gap: 10px; min-width: 0; }
+  .brand-logo { height: 31px; }
   .brand-text small { display: none; }
   .brand-text strong { font-size: 16px; white-space: nowrap; }
   .nav-toggle { flex: none; padding: 0 12px; }
@@ -717,6 +720,11 @@ table { border-collapse: collapse; width: 100%; }
   .message-layout { grid-template-columns: 1fr; }
   .doc-banner { flex-direction: column; align-items: flex-start; }
   .section { padding: 52px 0; }
+}
+
+@media (max-width: 360px) {
+  .brand-logo { height: 26px; }
+  .nav-toggle { padding: 0 10px; gap: 6px; }
 }
 
 @media (prefers-reduced-motion: reduce) {

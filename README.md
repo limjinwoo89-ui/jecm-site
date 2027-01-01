@@ -16,7 +16,7 @@ GitHub Pages 등 정적 호스팅에 `jec-site/` 폴더를 그대로 올리면 �
 - `archive.html` — 학술지자료실
 - `notices.html` — 공지사항 / Call for Papers (`#cfp`, `#board`, `#ethics`, `#rules`)
 - `404.html`
-- `assets/` — `styles.css`, `app.js`, `favicon.svg`, `fonts/` (JEC Serif / JEC Sans woff2 subset)
+- `assets/` — `styles.css`, `app.js`, `jecm-logo-a.png`(헤더 로고 A안 916×136), `favicon.png`·`favicon-192.png`·`apple-touch-icon.png`(공식 나무 심볼 파비콘), `fonts/` (JEC Serif / JEC Sans woff2 subset)
 - `docs/` — 창간 규정 세트 문서가 있는 경우 복사되어 내려받기 링크로 연결됩니다.
   (`downloads/jec-launch-pack/`에 문서가 생기면 `python3 work/jec-site/build.py`를 다시 실행)
 
